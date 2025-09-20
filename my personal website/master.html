@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jose Vivin Parakkal - Portfolio</title>
+<style>
+/* ---------- Global Reset & Fonts ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #0f0f0f, #1a1a1a, #0f0f0f);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ---------- Header / Tabs ---------- */
+header {
+  padding: 1rem 2rem;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  text-align: center;
+}
+
+header .website-title {
+  font-size: 1.6rem;
+  color: #00f5d4;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #aaa;
+  font-weight: 500;
+  position: relative;
+  padding-bottom: 4px;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #fff;
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, #00f5d4, #9b5de5, #f15bb5);
+  transition: 0.3s;
+  border-radius: 2px;
+}
+
+nav a.active::after {
+  width: 100%;
+}
+
+/* ---------- Sections ---------- */
+section {
+  display: none; /* hide all sections initially */
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 2rem;
+  animation: fadeIn 0.5s ease-in-out;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section.active {
+  display: flex;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity:1;}
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #00f5d4, #9b5de5, #f15bb5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  color: #ccc;
+  line-height: 1.5;
+}
+
+/* ---------- Cards ---------- */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.card {
+  background: rgba(0,0,0,0.4);
+  border: 2px solid transparent;
+  border-image: linear-gradient(90deg, #00f5d4, #9b5de5, #f15bb5) 1;
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 1.5rem;
+  flex: 1 1 250px;
+  text-align: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+/* Make all cards in the same row equal height */
+.card-container {
+  align-items: stretch;
+}
+
+/* Images in cards */
+.card img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin-bottom: 0.8rem;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(155, 93, 229, 0.4);
+  border: 2px solid;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: linear-gradient(90deg, #00f5d4, #9b5de5, #f15bb5);
+  color: #0f0f0f;
+  font-weight: 600;
+  margin-top: auto;
+}
+
+.gmail-link {
+  color: #fff;
+  text-decoration: none;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="website-title">My Personal Website<br>
+<br></div>
+  <nav>
+    <ul>
+      <li><a href="#" class="tab-link active" data-tab="home">Home</a></li>
+      <li><a href="#" class="tab-link" data-tab="hobbies">Hobbies</a></li>
+      <li><a href="#" class="tab-link" data-tab="qualifications">Qualifications</a></li>
+      <li><a href="#" class="tab-link" data-tab="activities">Activities</a></li>
+      <li><a href="#" class="tab-link" data-tab="parents">Parents</a></li>
+      <li><a href="#" class="tab-link" data-tab="contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ---------- Sections ---------- -->
+<section id="home" class="active">
+  <img src="images/me.jpg" alt="Jose Vivin" style="width:180px; height:180px; border-radius:50%; object-fit:cover; margin-bottom:1rem; border:3px solid #00f5d4;">
+  <h1>Jose Vivin Parakkal</h1>
+  <p>Welcome to my personal space</p>
+</section>
+
+<section id="hobbies">
+  <h1>My Hobbies</h1>
+  <div class="card-container">
+    <div class="card">
+      <img src="images/reading.jpg" alt="Reading">
+      <h2>📖 Reading</h2>
+      <p>Exploring novels and tech articles keeps me inspired.</p>
+    </div>
+    <div class="card">
+      <img src="images/sports.jpg" alt="Sports">
+      <h2>⚽ Sports</h2>
+      <p>Football and badminton help me stay active and focused.</p>
+    </div>
+  </div>
+</section>
+
+<section id="qualifications">
+  <h1>My Qualifications</h1>
+  <div class="card-container">
+    <div class="card">
+      <h2>Class 10 (SSLC)</h2>
+      <p>Completed Class 10 from <strong>JyothiNivas Public School</strong> with distinction.</p>
+    </div>
+    <div class="card">
+      <h2>Class 12 (Higher Secondary)</h2>
+      <p>Completed Class 12 in <strong>Commerce Stream</strong> from <strong>JyothiNivas Public School</strong>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="activities">
+  <h1>Extra-Curricular Activities</h1>
+  <div class="card-container">
+    <div class="card">
+      <img src="images/sports.jpg" alt="Sports">
+      <h2>Sports & Fitness</h2>
+      <p>Played football and badminton regularly. Learned teamwork and discipline.</p>
+    </div>
+    <div class="card">
+      <img src="images/cultural.jpg" alt="Cultural Activities">
+      <h2>Cultural Activities</h2>
+      <p>Took part in music, dance, and drama events. Enhanced creativity.</p>
+    </div>
+  </div>
+</section>
+
+<section id="parents">
+  <h1>My Family</h1>
+  <div class="card-container">
+    <div class="card">
+      <h2>👨 Father: Vivin Parakkal</h2>
+      <p>💼 Profession: Assistant Manager, Osaka Air Travels</p>
+    </div>
+    <div class="card">
+      <h2>👩 Mother: Seethal Vivin</h2>
+      <p>💼 Profession: Teacher</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h1>Contact Me</h1>
+  <div class="card-container">
+    <div class="card">
+      <h2>📧 Email</h2>
+      <p><a href="mailto:josevivin360@gmail.com" class="gmail-link">josevivin360@gmail.com</a></p>
+    </div>
+    <div class="card">
+      <h2>📞 Phone</h2>
+      <p>+91 7356356491</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 JOSE VIVIN. All rights reserved.</p>
+</footer>
+
+<script>
+// ---------- Tab Click ----------
+const tabs = document.querySelectorAll('.tab-link');
+const sections = document.querySelectorAll('section');
+
+tabs.forEach(tab => {
+  tab.addEventListener('click', e => {
+    e.preventDefault();
+    const target = tab.getAttribute('data-tab');
+
+    // Remove active class from all tabs & sections
+    tabs.forEach(t => t.classList.remove('active'));
+    sections.forEach(s => s.classList.remove('active'));
+
+    // Add active class to clicked tab & its section
+    tab.classList.add('active');
+    document.getElementById(target).classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
